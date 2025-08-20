@@ -1,5 +1,4 @@
  # Here is a new update by San1444D
- # Here is another update by Sann1444D
 # Shipping Cost Calculator
 
 ## Input package weight and shipping rate
